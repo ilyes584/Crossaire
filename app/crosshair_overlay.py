@@ -1,4 +1,3 @@
-```python
 from PySide6.QtWidgets import QWidget
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QPainter, QPen, QColor
