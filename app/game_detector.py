@@ -1,3 +1,4 @@
+
 import psutil
 
 GAMES = {
@@ -6,6 +7,7 @@ GAMES = {
     "cs2": ["cs2.exe"],
     "minecraft": ["javaw.exe"],
 }
+
 
 def detect_game():
     for process in psutil.process_iter(["name"]):
