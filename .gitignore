@@ -1,0 +1,14 @@
+```gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.spec
+
+build/
+dist/
+venv/
+.env
+
+.DS_Store
+Thumbs.db
+```
