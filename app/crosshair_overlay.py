@@ -1,3 +1,4 @@
+
 from PySide6.QtWidgets import QWidget
 from PySide6.QtCore import Qt
 from PySide6.QtGui import QPainter, QPen, QColor
@@ -26,15 +27,9 @@ class CrosshairOverlay(QWidget):
             Qt.WidgetAttribute.WA_TransparentForMouseEvents
         )
 
-        self.showFullScreen()
-
     def paintEvent(self, event):
         painter = QPainter(self)
-
-        painter.setRenderHint(
-            QPainter.RenderHint.Antialiasing
-        )
-
+        painter.setRenderHint(QPainter.RenderHint.Antialiasing)
         painter.setPen(QPen(self.color, self.thickness))
 
         x = self.width() // 2
