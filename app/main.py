@@ -1,3 +1,4 @@
+
 import sys
 
 from PySide6.QtWidgets import QApplication
@@ -7,7 +8,6 @@ from PySide6.QtGui import QColor
 from game_detector import detect_game
 from crosshair_overlay import CrosshairOverlay
 from profiles import PROFILES
-
 
 app = QApplication(sys.argv)
 
@@ -45,4 +45,3 @@ timer.timeout.connect(check_game)
 timer.start(1000)
 
 sys.exit(app.exec())
-```
