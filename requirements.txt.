@@ -1,0 +1,5 @@
+PySide6
+psutil
+pyinstaller
+python-dotenv
+requests
