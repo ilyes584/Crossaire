@@ -1,3 +1,4 @@
+
 PROFILES = {
     "fortnite": {
         "color": "#00ff00",
